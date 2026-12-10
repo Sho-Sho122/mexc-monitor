@@ -1,208 +1,215 @@
 {
   "balance": 367.7066073044372,
   "signals": {
-    "NVIDIA_USDT": {
-      "grade": "B",
+    "ZETA_USDT": {
+      "grade": "B+",
       "direction": "LONG",
-      "edge": 21.5,
-      "price": 137.15,
-      "time": "2026-12-10T09:01:38.062507"
+      "edge": 33.0,
+      "price": 0.03398,
+      "time": "2026-12-10T09:22:25.811850"
+    },
+    "XAUT_USDT": {
+      "grade": "B",
+      "direction": "SHORT",
+      "edge": 26.0,
+      "price": 3789.23,
+      "time": "2026-12-10T09:22:25.811873"
+    },
+    "XAU_USDT": {
+      "grade": "B",
+      "direction": "SHORT",
+      "edge": 24.0,
+      "price": 3816.41,
+      "time": "2026-12-10T09:22:25.811886"
+    },
+    "USOIL_USDT": {
+      "grade": "B",
+      "direction": "SHORT",
+      "edge": 22.0,
+      "price": 81.67,
+      "time": "2026-12-10T09:22:25.811897"
     },
     "ZEC_USDT": {
       "grade": "B",
       "direction": "LONG",
-      "edge": 21.0,
-      "price": 795.65,
-      "time": "2026-12-10T09:01:38.255843"
-    },
-    "WLD_USDT": {
-      "grade": "B",
-      "direction": "LONG",
-      "edge": 19.0,
-      "price": 0.2096,
-      "time": "2026-12-10T09:01:38.716580"
-    },
-    "CRCLSTOCK_USDT": {
-      "grade": "C",
-      "direction": "LONG",
-      "edge": 16.5,
-      "price": 49.93,
-      "time": "2026-12-10T09:01:38.936265"
-    },
-    "SOL_USDT": {
-      "grade": "C",
-      "direction": "LONG",
-      "edge": 14.0,
-      "price": 62.36,
-      "time": "2026-12-10T09:01:38.936300"
-    },
-    "SOXS_USDT": {
-      "grade": "C",
-      "direction": "SHORT",
-      "edge": 13.0,
-      "price": 45.76,
-      "time": "2026-12-10T09:01:38.936311"
-    },
-    "SILVER_USDT": {
-      "grade": "C",
-      "direction": "SHORT",
-      "edge": 11.5,
-      "price": 46.83,
-      "time": "2026-12-10T09:01:38.936321"
-    },
-    "SKHYSTOCK_USDT": {
-      "grade": "C",
-      "direction": "LONG",
-      "edge": 11.5,
-      "price": 135.11,
-      "time": "2026-12-10T09:01:38.936335"
-    },
-    "XAUT_USDT": {
-      "grade": "C",
-      "direction": "SHORT",
-      "edge": 10.5,
-      "price": 3799.17,
-      "time": "2026-12-10T09:01:38.936345"
-    },
-    "SOXL_USDT": {
-      "grade": "C",
-      "direction": "LONG",
-      "edge": 9.5,
-      "price": 37.67,
-      "time": "2026-12-10T09:01:38.936354"
-    },
-    "SPCXSTOCK_USDT": {
-      "grade": "C",
-      "direction": "SHORT",
-      "edge": 8.5,
-      "price": 138.99,
-      "time": "2026-12-10T09:01:38.936363"
-    },
-    "TESLA_USDT": {
-      "grade": "C",
-      "direction": "SHORT",
-      "edge": 8.5,
-      "price": 353.78,
-      "time": "2026-12-10T09:01:38.936371"
-    },
-    "HYPE_USDT": {
-      "grade": "C",
-      "direction": "LONG",
-      "edge": 8.0,
-      "price": 64.352,
-      "time": "2026-12-10T09:01:38.936380"
-    },
-    "XAU_USDT": {
-      "grade": "C",
-      "direction": "SHORT",
-      "edge": 7.5,
-      "price": 3826.68,
-      "time": "2026-12-10T09:01:38.936415"
-    },
-    "SPY_USDT": {
-      "grade": "C",
-      "direction": "LONG",
-      "edge": 7.5,
-      "price": 728.24,
-      "time": "2026-12-10T09:01:38.936424"
-    },
-    "BTC_USDT": {
-      "grade": "C",
-      "direction": "LONG",
-      "edge": 6.0,
-      "price": 50368.0,
-      "time": "2026-12-10T09:01:38.936433"
-    },
-    "KORU_USDT": {
-      "grade": "C",
-      "direction": "SHORT",
-      "edge": 6.0,
-      "price": 7.923,
-      "time": "2026-12-10T09:01:38.936441"
-    },
-    "XRP_USDT": {
-      "grade": "C",
-      "direction": "SHORT",
-      "edge": 5.5,
-      "price": 0.8149,
-      "time": "2026-12-10T09:01:38.936449"
-    },
-    "NAS100_USDT": {
-      "grade": "C",
-      "direction": "LONG",
-      "edge": 5.5,
-      "price": 26966.0,
-      "time": "2026-12-10T09:01:38.936457"
+      "edge": 20.0,
+      "price": 797.79,
+      "time": "2026-12-10T09:22:25.811908"
     },
     "UKOIL_USDT": {
       "grade": "C",
       "direction": "SHORT",
-      "edge": 5.5,
-      "price": 88.98,
-      "time": "2026-12-10T09:01:38.936465"
+      "edge": 17.5,
+      "price": 88.82,
+      "time": "2026-12-10T09:22:25.811918"
+    },
+    "KORU_USDT": {
+      "grade": "C",
+      "direction": "SHORT",
+      "edge": 16.0,
+      "price": 7.807,
+      "time": "2026-12-10T09:22:25.811927"
+    },
+    "SILVER_USDT": {
+      "grade": "C",
+      "direction": "SHORT",
+      "edge": 15.0,
+      "price": 46.71,
+      "time": "2026-12-10T09:22:25.811940"
     },
     "SKHYNIXSTOCK_USDT": {
       "grade": "C",
       "direction": "SHORT",
-      "edge": 3.5,
-      "price": 988.08,
-      "time": "2026-12-10T09:01:38.936474"
+      "edge": 13.5,
+      "price": 973.14,
+      "time": "2026-12-10T09:22:25.811950"
+    },
+    "CRCLSTOCK_USDT": {
+      "grade": "C",
+      "direction": "LONG",
+      "edge": 13.5,
+      "price": 49.7,
+      "time": "2026-12-10T09:22:25.811959"
     },
     "MUSTOCK_USDT": {
       "grade": "C",
-      "direction": "SHORT",
-      "edge": 2.5,
-      "price": 744.11,
-      "time": "2026-12-10T09:01:38.936482"
-    },
-    "SNDKSTOCK_USDT": {
-      "grade": "C",
       "direction": "LONG",
-      "edge": 2.5,
-      "price": 95.2,
-      "time": "2026-12-10T09:01:38.936489"
+      "edge": 12.5,
+      "price": 743.19,
+      "time": "2026-12-10T09:22:25.811967"
     },
-    "USOIL_USDT": {
+    "XRP_USDT": {
       "grade": "C",
       "direction": "SHORT",
-      "edge": 2.5,
-      "price": 81.83,
-      "time": "2026-12-10T09:01:38.936497"
+      "edge": 10.0,
+      "price": 0.8111,
+      "time": "2026-12-10T09:22:25.811975"
     },
-    "INTCSTOCK_USDT": {
-      "grade": "C",
-      "direction": "SHORT",
-      "edge": 2.5,
-      "price": 57.74,
-      "time": "2026-12-10T09:01:38.936504"
-    },
-    "SNXX_USDT": {
+    "SPY_USDT": {
       "grade": "C",
       "direction": "LONG",
-      "edge": 1.5,
-      "price": 18.27,
-      "time": "2026-12-10T09:01:38.936514"
+      "edge": 9.5,
+      "price": 727.76,
+      "time": "2026-12-10T09:22:25.811983"
     },
-    "ETH_USDT": {
+    "WLD_USDT": {
       "grade": "C",
       "direction": "LONG",
-      "edge": 0.5,
-      "price": 1509.18,
-      "time": "2026-12-10T09:01:38.936523"
+      "edge": 9.5,
+      "price": 0.2086,
+      "time": "2026-12-10T09:22:25.987096"
     },
     "ANTHROPIC_USDT": {
       "grade": "C",
       "direction": "SHORT",
-      "edge": 0.5,
-      "price": 120.23,
-      "time": "2026-12-10T09:01:38.936530"
+      "edge": 9.5,
+      "price": 119.82,
+      "time": "2026-12-10T09:22:25.987126"
+    },
+    "ETH_USDT": {
+      "grade": "C",
+      "direction": "SHORT",
+      "edge": 8.5,
+      "price": 1502.87,
+      "time": "2026-12-10T09:22:25.987137"
+    },
+    "BTC_USDT": {
+      "grade": "C",
+      "direction": "SHORT",
+      "edge": 7.5,
+      "price": 50089.7,
+      "time": "2026-12-10T09:22:25.987146"
+    },
+    "INTCSTOCK_USDT": {
+      "grade": "C",
+      "direction": "SHORT",
+      "edge": 6.5,
+      "price": 57.54,
+      "time": "2026-12-10T09:22:25.987154"
+    },
+    "SOL_USDT": {
+      "grade": "C",
+      "direction": "LONG",
+      "edge": 5.5,
+      "price": 62.05,
+      "time": "2026-12-10T09:22:25.987163"
+    },
+    "SOXS_USDT": {
+      "grade": "C",
+      "direction": "LONG",
+      "edge": 5.0,
+      "price": 46.22,
+      "time": "2026-12-10T09:22:25.987171"
+    },
+    "NVIDIA_USDT": {
+      "grade": "C",
+      "direction": "SHORT",
+      "edge": 4.5,
+      "price": 136.39,
+      "time": "2026-12-10T09:22:25.987180"
+    },
+    "SNDKSTOCK_USDT": {
+      "grade": "C",
+      "direction": "SHORT",
+      "edge": 4.5,
+      "price": 94.91,
+      "time": "2026-12-10T09:22:25.987187"
+    },
+    "TESLA_USDT": {
+      "grade": "C",
+      "direction": "SHORT",
+      "edge": 4.5,
+      "price": 353.69,
+      "time": "2026-12-10T09:22:25.987196"
+    },
+    "SKHYSTOCK_USDT": {
+      "grade": "C",
+      "direction": "SHORT",
+      "edge": 4.5,
+      "price": 133.49,
+      "time": "2026-12-10T09:22:25.987204"
+    },
+    "SOXL_USDT": {
+      "grade": "C",
+      "direction": "LONG",
+      "edge": 2.5,
+      "price": 37.31,
+      "time": "2026-12-10T09:22:25.987211"
     },
     "ENA_USDT": {
       "grade": "C",
       "direction": "SHORT",
-      "edge": 0.0,
-      "price": 0.10008,
-      "time": "2026-12-10T09:01:38.936538"
+      "edge": 2.5,
+      "price": 0.09984,
+      "time": "2026-12-10T09:22:25.987219"
+    },
+    "SNXX_USDT": {
+      "grade": "C",
+      "direction": "SHORT",
+      "edge": 2.5,
+      "price": 18.17,
+      "time": "2026-12-10T09:22:25.987227"
+    },
+    "NAS100_USDT": {
+      "grade": "C",
+      "direction": "SHORT",
+      "edge": 1.5,
+      "price": 26942.0,
+      "time": "2026-12-10T09:22:25.987235"
+    },
+    "HYPE_USDT": {
+      "grade": "C",
+      "direction": "SHORT",
+      "edge": 1.5,
+      "price": 64.09,
+      "time": "2026-12-10T09:22:25.987242"
+    },
+    "SPCXSTOCK_USDT": {
+      "grade": "C",
+      "direction": "SHORT",
+      "edge": 0.5,
+      "price": 138.88,
+      "time": "2026-12-10T09:22:25.987249"
     }
   },
   "orders": {
@@ -569,38 +576,60 @@
       "planned_loss": 0.3641095504380837,
       "updated_at": "2026-12-10T02:02:03.440747"
     },
-    "NVIDIA_USDT": {
-      "grade": "B",
+    "ZETA_USDT": {
+      "grade": "B+",
       "direction": "LONG",
-      "entry": 136.55371897200095,
-      "sl": 133.11324,
-      "tp": 143.4346769160029,
-      "qty": 0.7323125342379292,
+      "entry": 0.03339852374919991,
+      "sl": 0.03240506,
+      "tp": 0.03538545124759973,
+      "qty": 2994.1443146089828,
       "notional": 100.0,
-      "planned_loss": 2.5195058749783286,
-      "updated_at": "2026-12-10T09:01:38.062487"
+      "planned_loss": 2.974573836437036,
+      "updated_at": "2026-12-10T09:22:25.811832"
+    },
+    "XAUT_USDT": {
+      "grade": "B",
+      "direction": "SHORT",
+      "entry": 3798.444371922226,
+      "sl": 3824.4336000000003,
+      "tp": 3746.465915766677,
+      "qty": 0.026326566933345504,
+      "notional": 100.0,
+      "planned_loss": 0.6842071525355111,
+      "updated_at": "2026-12-10T09:22:25.811870"
+    },
+    "XAU_USDT": {
+      "grade": "B",
+      "direction": "SHORT",
+      "entry": 3825.969328229148,
+      "sl": 3853.60182,
+      "tp": 3770.7043446874436,
+      "qty": 0.02613716719111417,
+      "notional": 100.0,
+      "planned_loss": 0.7222350573218473,
+      "updated_at": "2026-12-10T09:22:25.811883"
+    },
+    "USOIL_USDT": {
+      "grade": "B",
+      "direction": "SHORT",
+      "entry": 81.77318264641187,
+      "sl": 82.08384,
+      "tp": 81.15186793923561,
+      "qty": 1.2228948019841797,
+      "notional": 100.0,
+      "planned_loss": 0.3799012629010815,
+      "updated_at": "2026-12-10T09:22:25.811895"
     },
     "ZEC_USDT": {
       "grade": "B",
       "direction": "LONG",
-      "entry": 785.9296943538644,
-      "sl": 760.6656200000001,
-      "tp": 836.4578430615932,
-      "qty": 0.12723784419700912,
+      "entry": 790.929762807328,
+      "sl": 766.9031200000001,
+      "tp": 838.9830484219838,
+      "qty": 0.1264334770322206,
       "notional": 100.0,
-      "planned_loss": 3.214546356418642,
-      "updated_at": "2026-12-10T09:01:38.255823"
-    },
-    "WLD_USDT": {
-      "grade": "B",
-      "direction": "LONG",
-      "entry": 0.2089299623999776,
-      "sl": 0.2062866,
-      "tp": 0.21421668719993284,
-      "qty": 478.62929209051885,
-      "notional": 100.0,
-      "planned_loss": 1.2651906742399817,
-      "updated_at": "2026-12-10T09:01:38.716561"
+      "planned_loss": 3.037771991541661,
+      "updated_at": "2026-12-10T09:22:25.811906"
     }
   },
   "positions": {
@@ -633,6 +662,6 @@
     "unknown": 1,
     "total_pnl": 329.7066073044372
   },
-  "last_heartbeat": "2026-12-10 08:24:22.781619",
-  "last_processed_scan": "mexc_scan_20261210_090137.csv"
+  "last_heartbeat": "2026-12-10 08:40:40.186627",
+  "last_processed_scan": "mexc_scan_20261210_092224.csv"
 }
