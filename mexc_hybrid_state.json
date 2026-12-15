@@ -1,5 +1,5 @@
 {
-  "balance": 7.103284220649897,
+  "balance": 6.903094480709327,
   "positions": {
     "PROM_USDT": {
       "symbol": "PROM_USDT",
@@ -81,104 +81,138 @@
         "minus_0_75r": null,
         "minus_1r": null
       }
+    },
+    "WLD_USDT": {
+      "symbol": "WLD_USDT",
+      "direction": "LONG",
+      "rank": "A",
+      "entry_type": "A_MARKET",
+      "entry": 0.2076,
+      "sl": 0.20686285714285715,
+      "tp": 0.2090742857142857,
+      "risk_usdt": 0.10009486997028524,
+      "risk_price": 0.0007371428571428529,
+      "opened_at": "2026-12-14T20:40:18.803947+09:00",
+      "score_long": 5,
+      "score_short": 0,
+      "reason": "PULLBACK LONG / TREND_VOLUME LONG(補助) / OI LONG(2.13%)",
+      "mfe_r": 0.0,
+      "mae_r": 0.0,
+      "levels": {
+        "plus_0_5r": null,
+        "plus_1r": null,
+        "plus_1_5r": null,
+        "plus_2r": null,
+        "plus_3r": null,
+        "minus_0_5r": null,
+        "minus_0_75r": null,
+        "minus_1r": null
+      }
     }
   },
-  "limit_orders": {},
+  "limit_orders": {
+    "BTC_USDT": {
+      "direction": "LONG",
+      "rank": "B+",
+      "limit_price": 45447.3266,
+      "created_at": "2026-12-16T04:20:03.885723+09:00"
+    }
+  },
   "last_signal": {
     "XAU_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275110+09:00"
+      "time": "2026-12-16T04:20:04.071684+09:00"
     },
     "XAUT_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275137+09:00"
+      "time": "2026-12-16T04:20:04.071706+09:00"
     },
     "HYPE_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275146+09:00"
+      "time": "2026-12-16T04:20:04.071720+09:00"
     },
     "BTC_USDT": {
-      "rank": "C",
-      "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275099+09:00"
+      "rank": "B+",
+      "direction": "LONG",
+      "time": "2026-12-16T04:20:03.885737+09:00"
     },
     "ETH_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275102+09:00"
+      "time": "2026-12-16T04:20:04.071669+09:00"
     },
     "SOL_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275108+09:00"
+      "time": "2026-12-16T04:20:04.071681+09:00"
     },
     "SOXL_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275106+09:00"
+      "time": "2026-12-16T04:20:04.071676+09:00"
     },
     "XRP_USDT": {
-      "rank": "C",
-      "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275139+09:00"
+      "rank": "B",
+      "direction": "LONG",
+      "time": "2026-12-16T04:20:04.071640+09:00"
     },
     "MUSTOCK_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275129+09:00"
+      "time": "2026-12-16T04:20:04.071693+09:00"
     },
     "SNDKSTOCK_USDT": {
       "rank": "C",
-      "direction": "SHORT",
-      "time": "2026-12-16T03:59:03.275086+09:00"
+      "direction": "NEUTRAL",
+      "time": "2026-12-16T04:20:04.071711+09:00"
     },
     "SILVER_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275114+09:00"
+      "time": "2026-12-16T04:20:04.071691+09:00"
     },
     "ZEC_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275104+09:00"
+      "time": "2026-12-16T04:20:04.071672+09:00"
     },
     "SAMSUNGSTOCK_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275163+09:00"
+      "time": "2026-12-16T04:20:04.071748+09:00"
     },
     "SKHYNIXSTOCK_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275127+09:00"
+      "time": "2026-12-16T04:20:04.071688+09:00"
     },
     "DOGE_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-14T11:47:32.946905+09:00"
+      "time": "2026-12-14T11:34:39.084782+09:00"
     },
     "PEPE_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275161+09:00"
+      "time": "2026-12-16T04:20:04.071741+09:00"
     },
     "SUI_USDT": {
       "rank": "C",
-      "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275159+09:00"
+      "direction": "LONG",
+      "time": "2026-12-16T04:20:04.071665+09:00"
     },
     "LINK_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-14T18:28:14.029395+09:00"
+      "time": "2026-12-14T18:49:03.999922+09:00"
     },
     "USOIL_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275141+09:00"
+      "time": "2026-12-16T04:20:04.071708+09:00"
     },
     "SPX500_USDT": {
       "rank": "C",
@@ -188,42 +222,42 @@
     "TAO_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-15T22:50:58.293584+09:00"
+      "time": "2026-12-15T22:33:48.344391+09:00"
     },
     "ENA_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-14T02:09:21.316031+09:00"
+      "time": "2026-12-14T01:48:28.180772+09:00"
     },
     "SKHYSTOCK_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275149+09:00"
+      "time": "2026-12-16T04:20:04.071723+09:00"
     },
     "SPCXSTOCK_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275155+09:00"
+      "time": "2026-12-16T04:20:04.071733+09:00"
     },
     "KORU_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275148+09:00"
+      "time": "2026-12-16T04:20:04.071726+09:00"
     },
     "AAVE_USDT": {
       "rank": "C",
-      "direction": "LONG",
-      "time": "2026-12-14T05:43:00.904857+09:00"
+      "direction": "NEUTRAL",
+      "time": "2026-12-14T05:56:11.838825+09:00"
     },
     "ADA_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-14T04:31:18.277668+09:00"
+      "time": "2026-12-14T04:14:26.103645+09:00"
     },
     "WLD_USDT": {
-      "rank": "C",
-      "direction": "NEUTRAL",
-      "time": "2026-12-14T20:16:37.850196+09:00"
+      "rank": "A",
+      "direction": "LONG",
+      "time": "2026-12-14T20:40:18.804137+09:00"
     },
     "PUMPFUN_USDT": {
       "rank": "C",
@@ -233,7 +267,7 @@
     "NAS100_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275131+09:00"
+      "time": "2026-12-16T04:20:04.071697+09:00"
     },
     "ZRO_USDT": {
       "rank": "C",
@@ -258,7 +292,7 @@
     "SOXS_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275156+09:00"
+      "time": "2026-12-16T04:20:04.071738+09:00"
     },
     "ONG_USDT": {
       "rank": "C",
@@ -268,7 +302,7 @@
     "NVIDIA_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275134+09:00"
+      "time": "2026-12-16T04:20:04.071700+09:00"
     },
     "BICO_USDT": {
       "rank": "C",
@@ -301,9 +335,9 @@
       "time": "2026-11-16T20:57:41.933660+09:00"
     },
     "UNI_USDT": {
-      "rank": "C",
-      "direction": "NEUTRAL",
-      "time": "2026-12-14T12:20:38.881662+09:00"
+      "rank": "B",
+      "direction": "LONG",
+      "time": "2026-12-14T12:41:41.001924+09:00"
     },
     "ONDO_USDT": {
       "rank": "C",
@@ -333,7 +367,7 @@
     "SPY_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275151+09:00"
+      "time": "2026-12-16T04:20:04.071730+09:00"
     },
     "NIL_USDT": {
       "rank": "C",
@@ -373,7 +407,7 @@
     "UKOIL_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275164+09:00"
+      "time": "2026-12-16T04:20:04.071744+09:00"
     },
     "ZORA_USDT": {
       "rank": "C",
@@ -383,7 +417,7 @@
     "TESLA_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275136+09:00"
+      "time": "2026-12-16T04:20:04.071703+09:00"
     },
     "ARB_USDT": {
       "rank": "C",
@@ -417,8 +451,8 @@
     },
     "NEAR_USDT": {
       "rank": "C",
-      "direction": "NEUTRAL",
-      "time": "2026-12-15T08:51:20.977329+09:00"
+      "direction": "SHORT",
+      "time": "2026-12-15T09:50:36.207078+09:00"
     },
     "DASH_USDT": {
       "rank": "C",
@@ -443,7 +477,7 @@
     "LTC_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-14T08:44:46.843918+09:00"
+      "time": "2026-12-14T09:02:25.309543+09:00"
     },
     "ATOM_USDT": {
       "rank": "C",
@@ -488,7 +522,7 @@
     "SNXX_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275153+09:00"
+      "time": "2026-12-16T04:20:04.071735+09:00"
     },
     "DRAM_USDT": {
       "rank": "C",
@@ -518,7 +552,7 @@
     "RIVER_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-14T22:49:45.745046+09:00"
+      "time": "2026-12-14T23:06:44.845840+09:00"
     },
     "LONGXIA_USDT": {
       "rank": "C",
@@ -527,8 +561,8 @@
     },
     "BTW_USDT": {
       "rank": "C",
-      "direction": "NEUTRAL",
-      "time": "2026-12-14T23:27:32.946191+09:00"
+      "direction": "LONG",
+      "time": "2026-12-14T23:44:49.733213+09:00"
     },
     "BR_USDT": {
       "rank": "C",
@@ -578,7 +612,7 @@
     "ETC_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-14T10:00:59.536625+09:00"
+      "time": "2026-12-14T09:40:05.179366+09:00"
     },
     "WLFI_USDT": {
       "rank": "C",
@@ -616,9 +650,9 @@
       "time": "2026-09-27T06:59:16.501305+09:00"
     },
     "QNT_USDT": {
-      "rank": "C",
-      "direction": "NEUTRAL",
-      "time": "2026-12-14T16:41:06.702124+09:00"
+      "rank": "B",
+      "direction": "SHORT",
+      "time": "2026-12-14T16:24:06.191658+09:00"
     },
     "SAND_USDT": {
       "rank": "C",
@@ -627,8 +661,8 @@
     },
     "STRK_USDT": {
       "rank": "C",
-      "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275158+09:00"
+      "direction": "LONG",
+      "time": "2026-12-16T04:20:04.071659+09:00"
     },
     "FET_USDT": {
       "rank": "C",
@@ -753,7 +787,7 @@
     "INIT_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-15T00:31:23.889069+09:00"
+      "time": "2026-12-15T00:52:35.762773+09:00"
     },
     "XPT_USDT": {
       "rank": "C",
@@ -763,7 +797,7 @@
     "EVAA_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-15T01:55:58.887815+09:00"
+      "time": "2026-12-15T01:35:03.458106+09:00"
     },
     "RARE_USDT": {
       "rank": "C",
@@ -778,7 +812,7 @@
     "MUU_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-15T10:50:10.647544+09:00"
+      "time": "2026-12-15T07:58:10.915510+09:00"
     },
     "GOOGLSTOCK_USDT": {
       "rank": "C",
@@ -788,7 +822,7 @@
     "ANTHROPIC_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275142+09:00"
+      "time": "2026-12-16T04:20:04.071714+09:00"
     },
     "AVGOSTOCK_USDT": {
       "rank": "C",
@@ -798,7 +832,7 @@
     "CRCLSTOCK_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T03:59:03.275144+09:00"
+      "time": "2026-12-16T04:20:04.071717+09:00"
     },
     "PIEVERSE_USDT": {
       "rank": "C",
@@ -833,7 +867,7 @@
     "EWY_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T00:43:57.785676+09:00"
+      "time": "2026-12-16T00:22:49.488266+09:00"
     },
     "ALGO_USDT": {
       "rank": "C",
@@ -843,7 +877,7 @@
     "POWER_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-14T12:57:20.805394+09:00"
+      "time": "2026-12-14T12:41:41.002028+09:00"
     },
     "ZETA_USDT": {
       "rank": "C",
@@ -863,7 +897,7 @@
     "EDEN_USDT": {
       "rank": "C",
       "direction": "NEUTRAL",
-      "time": "2026-12-16T00:43:57.785667+09:00"
+      "time": "2026-12-16T00:22:49.488255+09:00"
     },
     "PONS_USDT": {
       "rank": "C",
@@ -871,11 +905,11 @@
       "time": "2026-12-13T23:56:08.379712+09:00"
     }
   },
-  "wins": 110,
+  "wins": 109,
   "losses": 327,
   "unknown": 0,
-  "closed_trades": 437,
-  "total_pnl": -30.896715779350124,
-  "last_scan": "mexc_scan_20261216_035903.csv",
-  "last_summary_at": "2026-12-15T22:17:07.860259+09:00"
+  "closed_trades": 436,
+  "total_pnl": -31.096905519290694,
+  "last_scan": "mexc_scan_20261216_042003.csv",
+  "last_summary_at": "2026-12-15T22:33:48.682498+09:00"
 }
